@@ -2,20 +2,20 @@
 
 1. generate model struct code under `internal/biz` for each service
 
-For the message with the specific comment in the proto file (see option `-c`), generate the corresponding golang struct code in specific file(set option `-m`).
+ - For the message with the specific comment in the proto file (see option `-c`), generate the corresponding golang struct code in specific file(set option `-m`).
 
 2. generate biz code under `internal/biz` for each service
 
-Generate the corresponding biz/usecase layer code based on RPC service.
-Also including `Repo` interface need implemented in data layer.
+ - Generate the corresponding biz/usecase layer code based on RPC service.
+ - Also including `Repo` interface need implemented in data layer.
 
 3. generate data code under `internal/data` for each service
 
-Generate the corresponding data layer code based on RPC service.
+ - Generate the corresponding data layer code based on RPC service.
 
 4. add overwrite flag
 
-Enable force overwrite the existing files. 
+ - Enable force overwrite the existing files. 
 
 ## Added commands and options
 
